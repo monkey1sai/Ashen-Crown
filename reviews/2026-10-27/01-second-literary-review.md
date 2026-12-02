@@ -17,7 +17,7 @@
 參見 [035 的追問與呼名](https://github.com/monkey1sai/Ashen-Crown/blob/1b8c07568babe44f1dc89cbaf74ff499434f2a99/daily/day-035.md#L41-L59)。
 
 ### 2. 三家不再只是任務名詞
-028 三人對同一批灰給出不同處置：柳家想賣，蘆嬸起初不想再拿著，阿砧的娘要留下來被看見。029 洛坎默默多留一指灰，比再說一句公道話有效。這些是人物分化，不是設定擴充。
+028 三人對同一批灰給出不同處置：柳家想賣，蘆嬸起初不想再拿著，阿粘的娘要留下來被看見。029 洛坎默默多留一指灰，比再說一句公道話有效。這些是人物分化，不是設定擴充。
 參見 [028 三家的不同選擇](https://github.com/monkey1sai/Ashen-Crown/blob/1b8c07568babe44f1dc89cbaf74ff499434f2a99/daily/day-028.md#L15-L68)、[029 多留的灰](https://github.com/monkey1sai/Ashen-Crown/blob/1b8c07568babe44f1dc89cbaf74ff499434f2a99/daily/day-029.md#L38-L49)。
 
 ### 3. 記憶代價開始有身體重量
