@@ -104,16 +104,16 @@
   ],
   "paragraphs_verified": 754,
   "missing_paragraphs": [],
-  "manuscript_sha256": "d2b16269a1dd54e17c6387b729e489c00d9859923edd48d1b165654f15697826",
-  "pdf_sha256": "09de5f2e50544cbf75b2203d5b37b3f3584a5161bd10fba69de2729da637e87b",
-  "pdf_bytes": 27692087,
+  "manuscript_sha256": "26a1ff7aca8c20f489b3beb1d673902cfea867f9eeaab883a2b1bc2c097421e6",
+  "pdf_sha256": "6b749b1bc63c8b4a20ed4f11cfb11c5ec14c98277eb0869dc20d1cde724f9ca2",
+  "pdf_bytes": 27738711,
   "images": [
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\灰燈旅店.png",
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\角色概念.png",
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\01-廢墟初遇.png",
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\04-汛溝救人.png",
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\17-燈下叫名.png",
-    "C:\\Users\\IOT\\.codex\\worktrees\\ashen-crown-novel\\Ashen-Crown\\novel\\illustrations\\20-燒乾的燈籠.png"
+    "/workspace/Ashen-Crown/novel/illustrations/灰燈旅店.png",
+    "/workspace/Ashen-Crown/novel/illustrations/角色概念.png",
+    "/workspace/Ashen-Crown/novel/illustrations/01-廢墟初遇.png",
+    "/workspace/Ashen-Crown/novel/illustrations/04-汛溝救人.png",
+    "/workspace/Ashen-Crown/novel/illustrations/17-燈下叫名.png",
+    "/workspace/Ashen-Crown/novel/illustrations/20-燒乾的燈籠.png"
   ],
   "scene_illustrations": [
     {

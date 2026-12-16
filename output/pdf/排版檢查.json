@@ -104,11 +104,12 @@
   ],
   "paragraphs_verified": 754,
   "missing_paragraphs": [],
-  "manuscript_sha256": "d2b16269a1dd54e17c6387b729e489c00d9859923edd48d1b165654f15697826",
-  "pdf_sha256": "4496af1fe4c3f76388815f99026e427c54d32df07f198194d54ff80e16dd83b7",
-  "pdf_bytes": 8891543,
+  "manuscript_sha256": "26a1ff7aca8c20f489b3beb1d673902cfea867f9eeaab883a2b1bc2c097421e6",
+  "pdf_sha256": "1adc6bfe0461d5a33d6bf29980a0e74628b387a0661205b59186ecabfc1dd50c",
+  "pdf_bytes": 8936247,
   "images": [
-    "C:\\Users\\IOT\\.codex\\generated_images\\01a18582-8405-79e3-9f25-41248c203c78\\exec-b6f797d4-4002-4cfb-8e92-754a96004c9b.png",
-    "C:\\Users\\IOT\\.codex\\generated_images\\01a18582-8405-79e3-9f25-41248c203c78\\exec-a5a01a6a-3ea2-4df5-97d0-2803059c619f.png"
-  ]
+    "/workspace/Ashen-Crown/novel/illustrations/灰燈旅店.png",
+    "/workspace/Ashen-Crown/novel/illustrations/角色概念.png"
+  ],
+  "scene_illustrations": []
 }
