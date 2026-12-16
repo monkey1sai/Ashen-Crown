@@ -9,3 +9,4 @@
 | 003 | clips/scene-003.mp4 | 2026-12-15 |
 | 004 | clips/scene-004.mp4 | 2026-12-15 |
 | 005 | clips/scene-005.mp4 | 2026-12-15 |
+| 006 | clips/scene-006.mp4 | 2026-12-16 |
