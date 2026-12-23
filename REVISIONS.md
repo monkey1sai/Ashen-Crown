@@ -4379,3 +4379,11 @@ daily/day-105.md、storyboard/day-105.md（10 鏡 76 秒）；舊稿修正 daily
 ### 四、本班變更檔案與體積
 - 變更檔案：`daily/day-107.md`、`storyboard/day-107.md`；回修 `daily/day-106.md`、`storyboard/day-106.md`；`bible.md`、`bible-appendix.md`、`summary.md`、`index.md`、`endgame.md`、`branches.md`、`experiments.md`、`program.md`、`REVISIONS.md`。
 - commit 前檔案大小（`wc -c`）：bible.md 29,009 B｜bible-appendix.md 540,911 B｜summary.md 11,649 B｜index.md 90,897 B。
+
+## 2026-12-23 09:00｜處理編輯總監每日評價 `editorial-review/day-107.md`（2026-12-22 評；總分 47／60）
+- 引用來源：`/workspace/editorial-review/day-107.md`（對 commit `3c7ac02` 的 `daily/day-107.md`、`storyboard/day-107.md` 與同 commit 補修的 `daily/day-106.md` 評稿；六面向 8／8／8／7／8／8＝47；自評 48，差 1 在伏筆）。
+- 建議 1（硬傷）：`daily/day-106.md` C 第 48 行「四人走過四個半時辰的路」改「三人」→ **採納**；已改 `daily/day-106.md` C 第 48 行並把檢查點補進 `program.md` §4。
+- 建議 2（軟項）：`daily/day-106.md` C 第 42 行括號裡冒號接引文像老闆娘當場開口，改為不帶冒號的旁白引述→ **採納**；已改 `daily/day-106.md` C 第 42 行。
+- 建議 3（軟項）：`daily/day-107.md` C 第 40 行薇爾留一個動作接住「南邊那筆」→ **採納**；已改 `daily/day-107.md` C 第 40 行（補「手指搭在腰間的繩結上停了一下，目光在窯後那排紅土坯房之間多停了一拍」）。
+- 實驗與分數：`experiments.md` 已補填 day-107 v1 編輯分數 `8／8／8／7／8／8＝47` 與校正紀錄；本班完成 day-108 實驗（v0＝47 丟、v1＝48 留發布、v2＝45 丟）。
+- 諮詢：無需諮詢：全部採納（3／3，含軟項 2 條）且單項自評與總監評分差未達 2 分，未質疑實驗選擇。
